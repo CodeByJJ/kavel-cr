@@ -1,0 +1,12 @@
+name: kavel_mcp
+version: 0.1.0
+
+authors:
+  - Kavel <support@kavel.ai>
+
+description: |
+  Lightweight Crystal Streamable HTTP Model Context Protocol (MCP) JSON-RPC client for Kavel AI video and image generation.
+
+crystal: ">= 1.10.0"
+
+license: MIT
